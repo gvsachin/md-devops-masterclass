@@ -29,5 +29,11 @@ pipeline {
                 '''
             }
         }
+          stage('pool scm checking'){
+            steps{
+                sh '''
+                   echo "checking the scm pool"             '''
+            }
+        }
     }
 }
