@@ -1,0 +1,10 @@
+pipeline {
+    agent any
+    stages{
+        stage('sachin testing qa'){
+            steps{
+                sh "echo 'Hellow World' "
+            }
+        }
+    }
+}

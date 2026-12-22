@@ -1,0 +1,26 @@
+pipeline {
+    agent any
+    stages{
+        stage('uptime'){
+            steps{
+                sh '''
+                   uptime 
+                '''
+            }
+        }
+         stage('Ram used'){
+            steps{
+                sh '''
+                   free -h 
+                '''
+            }
+        }
+         stage('Disk Used'){
+            steps{
+                sh '''
+                   df -kh 
+                '''
+            }
+        }
+    }
+}
