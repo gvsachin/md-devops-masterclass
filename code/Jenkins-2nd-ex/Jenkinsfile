@@ -22,5 +22,12 @@ pipeline {
                 '''
             }
         }
+          stage('Disk Usage'){
+            steps{
+                sh '''
+                   du -sch . 
+                '''
+            }
+        }
     }
 }
