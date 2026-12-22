@@ -6,7 +6,7 @@ import io
 from datetime import datetime
 
 # -----------------------------------
-# PAGE CONFIGURATION
+# PAGE CONFIGURATION BY SACHIN
 # -----------------------------------
 st.set_page_config(
     page_title="MicroDegree | Student Portal",
